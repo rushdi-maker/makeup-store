@@ -1,0 +1,6 @@
+- [x] Add credit line "Designed and written by Khoulod & Fatima Zahrae" to the footer in home.html
+- [x] Style the credit nicely with appropriate font size, color, and alignment to match the theme
+- [x] Replace "BEAUTY BLISS" in the navbar with "Designed and written by Khoulod & Fatima Zahrae"
+- [x] Make navbar icons black
+- [x] Fix navbar icons placement
+- [x] Add small picture in the corner of form.html
